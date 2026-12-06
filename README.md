@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Nathaniel Devlin 👋
 
-<!--
-**nathanieldev7/nathanieldev7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student athlete and developer from North Carolina. I build games, websites and interactive projection art.
 
-Here are some ideas to get you started:
+## 🔨 Projects
+- **[Links Life](https://www.roblox.com/games/113890861009326/Links-LIfe)**: a multiplayer Roblox golf game with two courses, 14 clubs and golf carts (Roblox Studio, Luau)
+- **[25-Day Fitness Advent Calendar](https://stackblitz.com/edit/stackblitz-starters-scz2xgw4)**: a Christmas countdown website (HTML, CSS)
+- **Projection Mapper**: a phone web app that controls animated projections on the walls of my room (HTML, CSS, JavaScript, TouchDesigner)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Portfolio
+[View my portfolio website](https://stackblitz.com/edit/4zr9u6bk)
+
+## 🧰 Tools I use
+HTML · CSS · JavaScript · Luau · Roblox Studio · TouchDesigner · AutoCAD · Revit
+
+## 📫 Contact
+natedevlin529@gmail.com
